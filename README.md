@@ -1,5 +1,7 @@
 # Krexa skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krexa-xyz-skills-939047b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krexa-xyz-skills-939047b8)
+
 **Give your AI agent any trading idea. It tells you if the idea works, then runs
 it for you, inside a loss limit the agent cannot break.**
 
